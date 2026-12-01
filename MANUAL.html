@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Helicoprion 5.0 beta: user manual</title>
+<style>
+  body { font-family: Segoe UI, Arial, sans-serif; max-width: 52em; margin: 2em auto; padding: 0 1em; line-height: 1.5; }
+  table { border-collapse: collapse; margin: 0.5em 0 1em; }
+  th, td { border: 1px solid #999; padding: 0.25em 0.6em; text-align: left; vertical-align: top; }
+  code, kbd { font-family: Consolas, monospace; }
+  @media (prefers-color-scheme: dark) { body { background: #1b1b1f; color: #e6e6e6; } th, td { border-color: #555; } a { color: #8ab4ff; } }
+</style>
+</head>
+<body>
+<h1>Helicoprion 5.0 beta</h1>
+<p>An accessible drum machine from Paleozoic Soundsystem: 20 drums, four blocks of up to 32
+steps, sample kits, and every function on the keyboard. Helicoprion is written to be used with
+the NVDA screen reader.</p>
+
+<h2 id="start">Getting started</h2>
+<ol>
+  <li>Unzip the folder anywhere and run <code>Helicoprion.exe</code>. Nothing is installed and
+  nothing goes online.</li>
+  <li>Helicoprion says it is ready and which kit it loaded. The focus is on the pattern grid.</li>
+  <li>Press <kbd>Q</kbd> to turn on step 1 of the Kick, <kbd>T</kbd> and <kbd>A</kbd> for steps
+  5 and 9, and <kbd>Space</kbd> to play. <kbd>Space</kbd> again stops.</li>
+  <li>Press <kbd>2</kbd> to choose the Snare and play it, then <kbd>T</kbd> and <kbd>G</kbd> for
+  steps 5 and 13.</li>
+  <li><kbd>L</kbd> opens the kits: move through a kit's drums to hear them, <kbd>Enter</kbd> loads it.</li>
+</ol>
+<p><kbd>F1</kbd> lists every key; <a href="KEYBINDINGS.md">KEYBINDINGS.md</a> has the same list.</p>
+
+<h2 id="window">The window</h2>
+<ul>
+  <li><strong>The pattern grid</strong>: the 20 drums and the steps of the block on screen. The
+  screen reader reads the step under the cursor: "Kick, step 5 of 16, on, ratchet 4x". Up and
+  Down choose the drum, Left and Right the step, Enter turns it on or off, Page Up and Page Down
+  change the block.</li>
+  <li><strong>Transport</strong>: Play / Stop, <strong>BPM</strong> (20 to 300) and
+  <strong>Volume</strong> (the master volume).</li>
+  <li><strong>Drum pads</strong>: 20 buttons. Pressing one plays the drum and chooses it.</li>
+  <li><strong>The menus</strong> (<kbd>Alt</kbd>): File, Pattern, Drum and Help hold every
+  command, with its key.</li>
+  <li><strong>The status bar</strong> shows what was last said.</li>
+</ul>
+<p>The letter and number keys work anywhere in the window except in the BPM field, where they type.</p>
+
+<h2 id="pattern">Patterns, blocks and steps</h2>
+<p>A pattern has four blocks that play in order; each block has 1 to 32 steps (16 unless
+changed). Block 1 always plays; the others can be turned on (<kbd>Shift</kbd>+<kbd>.</kbd>) and
+off (<kbd>Shift</kbd>+<kbd>,</kbd>) without losing their steps.</p>
+<p>Each pad has a level and a pan (its place in the mix, in the drum settings). Every step has
+a velocity, a share of its pad's level (velocity 100 on a pad at 50 plays at 50), a pan shift
+from its pad's pan, a swing (how far it is pushed toward the next step), and a ratchet: the step plays 2, 3, 4, 6 or 8 times, with a shape (none, decay, crescendo, triangle,
+random). <kbd>Shift</kbd> + a step key, or <kbd>Shift</kbd>+<kbd>Enter</kbd> in the grid, opens
+the step's settings; <kbd>Ctrl</kbd> + a step key turns its ratchet on or off.</p>
+
+<h3>Settings dialogs</h3>
+<p>Changes in the dialogs apply at once; <kbd>Esc</kbd> or Close closes. While one is open,
+<kbd>F5</kbd> plays or stops the pattern, and so does <kbd>Space</kbd> when the focus isn't on a
+button or checkbox.</p>
+<p>The step, block and drum dialogs open with the focus on <strong>Preview</strong> (also
+<kbd>F6</kbd>): the step alone with its settings as they are now, the block alone and once
+(even when other blocks play), or the drum's sound. A preview stops the pattern so it is
+heard alone; <kbd>F5</kbd> stops a preview.</p>
+<table>
+  <tr><th>Dialog</th><th>Key</th><th>Holds</th></tr>
+  <tr><td>Step</td><td>Shift + step key</td><td>Only this step: Preview (Alt+E); on, velocity (a share of the pad's level), pan shift from the pad, swing, ratchet count and shape; copy, paste, copy to the whole block</td></tr>
+  <tr><td>Block settings</td><td>-</td><td>Preview (Alt+E); whether it plays; its own step count, division and ratchet; polymetric; swing for the block; copy the block</td></tr>
+  <tr><td>Sequencer settings</td><td>Shift + -</td><td>Defaults for every block: steps, division, ratchet; swing and ratchets for every step</td></tr>
+  <tr><td>Drum settings</td><td>Shift + number (Ctrl + Shift + number for drums 11 to 20)</td><td>The pad's sample: Preview (Alt+V), Load, Clear, Browse sounds; the pad in the mix: its level and pan, for every hit; randomise the steps: a velocity variation (each step up to that many percent quieter; 0 resets them to 100) and a pan-shift spread, applied once to this block or all blocks; random pan on every hit (for live play); swing on its off-beats; its polymetric step count; Save this pad as sound (Alt+S, see <a href="#files">Saving and exporting</a>)</td></tr>
+  <tr><td>Clear</td><td>Shift + Delete</td><td>Clear the drum, the block or the pattern; reset step settings. The larger ones ask first</td></tr>
+</table>
+
+<h3>Polymetric blocks</h3>
+<p>Turn on "Polymetric" in a block's settings, then give a drum its own step count in its drum
+settings ("Polymetric steps"). A drum with 3 steps in a 16-step block loops every 3 steps.</p>
+
+<h2 id="kits">Kits and sounds</h2>
+<p>Every drum plays a sample. A kit gives all 20 drums their sounds at once; a drum the kit has
+no sound for is silent. Helicoprion comes with eight kits:</p>
+<ul>
+  <li>Tiktaalik TR Machines (loaded the first time), Tiktaalik Vintage Boxes, Tiktaalik Acoustic
+  Latin, Tiktaalik Dark Electro, Tiktaalik Engines: rendered from the Tiktaalik synthesizer;</li>
+  <li>DrumSynth Machine: DrumSynth 2.0 sounds rendered by Darkside;</li>
+  <li>Analog Hundred and Rock Room: free sample packs.</li>
+</ul>
+<p><kbd>L</kbd> opens the kit list. The second list holds the kit's drums: each plays as you move
+onto it. <kbd>Enter</kbd> (or Load kit) loads the kit. Below the lists are the kit's description
+and licence. Helicoprion loads the last kit you used when it starts again.</p>
+<p><kbd>Shift</kbd>+<kbd>L</kbd> opens the sounds of all kits for the chosen drum: every sound
+plays as you move, <kbd>Enter</kbd> puts it on the drum. Drum settings, Load sample, takes any
+WAV, AIFF, FLAC, OGG or MP3 file.</p>
+
+<h3>Making a kit</h3>
+<p>Make a folder in <code>Kits</code> with your sounds and a <code>kit.json</code>:</p>
+<pre><code>{
+  "format": "helicoprion-kit", "version": 1,
+  "name": "My Kit", "licence": "CC0 1.0", "description": "Short words about it",
+  "slots": { "Kick": "kick.wav", "Snare": "snare.wav", "4": "hats/closed.wav" }
+}</code></pre>
+<p>Slots are drum names (as in the drum list) or numbers 1 to 20; file paths are relative to the
+kit's folder. Add a <code>CREDITS.txt</code> saying where the sounds come from.</p>
+
+<h2 id="files">Saving and exporting</h2>
+<ul>
+  <li><strong>Save</strong> (<kbd>F2</kbd>) writes a <code>.shark</code> pattern: every step and
+  setting, the tempo and volume, and each drum's sample file. Opening it loads those samples
+  again; missing ones are named.</li>
+  <li><strong>Open</strong> (<kbd>Ctrl</kbd>+<kbd>O</kbd>) also opens patterns of the older
+  Helicoprion versions. Patterns made with the Tiktaalik synthesizer play the current kit on
+  their synthesized drums, and keep their synth sounds when saved again.</li>
+  <li><strong>Save as sound</strong> (<kbd>F3</kbd>) writes exactly one pass of the pattern,
+  from the first step to where it would start again, as a stereo WAV at 44.1 kHz: 16-bit with
+  dither, 24-bit, or 32-bit float (choose in the file type list). Copies placed end to end loop
+  seamlessly. Nothing comes before the first step, and a sound still ringing when the pass ends
+  is cut there: use shorter samples where that matters.</li>
+  <li><strong>Save this pad as sound</strong> (in a pad's drum settings, <kbd>Alt</kbd>+<kbd>S</kbd>)
+  writes the same pass with only that pad playing: the same length and timing as the whole
+  pattern, in the same format. The name offered is the pattern's name and the pad, for example
+  <code>pattern - Pad 01 Kick.wav</code>. The Closed HH still cuts the Open HH as in the mix,
+  so an Open HH file sounds as it does in the pattern.</li>
+  <li><strong>Save all pads as sounds</strong> (<kbd>Shift</kbd>+<kbd>F3</kbd>, File menu) writes
+  one such file for every pad that sounds. Give one name; each file is that name followed by its
+  pad (<code>name - Pad 01 Kick.wav</code>, <code>name - Pad 02 Snare.wav</code>, ...), all in
+  the folder chosen. If some of them are already there, Helicoprion asks once before replacing
+  them. Put the files side by side in an audio editor and they line up with each other and
+  with the whole pattern.</li>
+  <li>A pad that would be silent is never saved: one without a sample, without steps in the
+  blocks that play, with drum level 0, or with every step at velocity 0. Helicoprion says why
+  instead, and Save all pads names the pads with steps it left out. With the Volume at 0 no
+  sound is saved at all, since every file would be silent.</li>
+  <li>If a player cuts off the very start of an exported file, it is usually the sound device
+  waking up: the file itself starts on the first hit. Playing it while Helicoprion is open
+  (which keeps the device awake) shows the difference.</li>
+</ul>
+
+<h2 id="sound">How it sounds</h2>
+<p>The sound goes to Windows' default output device in shared mode. A safety limiter at the end
+keeps drums that land together from clipping (ceiling −1 dBFS); below that it changes nothing.
+Closed HH cuts a ringing Open HH.</p>
+
+<h2 id="where">Where things are kept</h2>
+<p>Helicoprion remembers the last folders, the export format and the last kit in
+<code>%APPDATA%\Paleozoic Soundsystem\Helicoprion\settings.json</code>. Delete the file to start
+fresh.</p>
+
+<h2 id="trouble">When something doesn't work</h2>
+<ul>
+  <li><strong>Nothing is spoken</strong>: NVDA must be running, and
+  <code>nvdaControllerClient.dll</code> must be next to <code>Helicoprion.exe</code>. Helicoprion
+  says so at startup when it is missing; the status bar shows every message anyway.</li>
+  <li><strong>No sound</strong>: Helicoprion says at startup when no output device opened. Check
+  Windows' default playback device.</li>
+  <li><strong>A drum is silent</strong>: the pad says "silent" when the drum has no sample. Load
+  a kit, or a sample in its drum settings.</li>
+</ul>
+
+<h2 id="licence">Licence</h2>
+<p>Helicoprion is under the PolyForm Noncommercial License 1.0.0 (LICENSE.md): free to use,
+share and change, not for commercial use. The sounds have their own licences, in each kit's
+<code>CREDITS.txt</code>; Rock Room's (CC BY-NC 4.0) also allows noncommercial use only.
+The licences of the software Helicoprion includes are in THIRD-PARTY-NOTICES.txt.</p>
+
+<h2 id="credits">Credits</h2>
+<p>Helicoprion is made by Paleozoic Soundsystem.</p>
+
+<h3>Sounds</h3>
+<p>Each kit's <code>CREDITS.txt</code> (in its folder in <code>Kits</code>) says where every
+sound comes from, its licence and what was changed.</p>
+<ul>
+  <li><strong>The Tiktaalik kits</strong>: rendered by Tiktaalik, the drum synthesizer from
+  Paleozoic Soundsystem. Tiktaalik Engines is Tiktaalik's own designs. The other four are mostly
+  presets from the library that ships with DrumSynth 2.0, the drum synthesizer by Paul Kellett
+  (mda), released under the MIT licence; Dark Electro's Kick is from the Dark kit by Darkside.
+  Each kit's <code>CREDITS.txt</code> lists the preset behind every drum.</li>
+  <li><strong>DrumSynth Machine</strong>: DrumSynth 2.0 sounds rendered by Darkside, used with
+  his permission.</li>
+  <li><strong>Analog Hundred</strong>: Roland System-100 drum sounds sampled by Bjorn Fogelberg
+  (1997), and Roland Juno-106 samples by Legowelt (legowelt.org), both given away free.</li>
+  <li><strong>Rock Room</strong>: a rock drum kit recorded by ltibbits on Freesound (2006),
+  CC BY-NC 4.0; every sound's Freesound page is listed in its <code>CREDITS.txt</code>.</li>
+</ul>
+
+<h3>Software</h3>
+<ul>
+  <li><a href="https://www.wxwidgets.org/">wxWidgets</a>: the window and its native controls,
+  with the image and compression libraries it uses (nanosvg, zlib, libpng, libjpeg-turbo,
+  libtiff, libwebp, liblzma, PCRE2).</li>
+  <li><a href="https://libsndfile.github.io/libsndfile/">libsndfile</a>, with libFLAC, libogg,
+  libvorbis, Opus, mpg123 and LAME: reading samples and writing WAV.</li>
+  <li><a href="https://miniaud.io/">miniaudio</a> by David Reid: the sound output.</li>
+  <li><a href="https://github.com/nlohmann/json">JSON for Modern C++</a> by Niels Lohmann:
+  patterns, kits and settings.</li>
+  <li>The <a href="https://github.com/nvaccess/nvda">NVDA Controller Client</a> by NV Access:
+  speech through NVDA.</li>
+  <li>Arthropleura, from Paleozoic Soundsystem: the speech and audio-output parts.</li>
+</ul>
+
+<h3>Methods</h3>
+<ul>
+  <li>The sample rate converter uses Lagrange interpolation, as described in J. O. Smith,
+  <em>Physical Audio Signal Processing</em> (CCRMA).</li>
+  <li>The safety limiter follows Geraint Luff (Signalsmith Audio), "Designing a straightforward
+  limiter" (2022).</li>
+  <li>16-bit export uses TPDF dither, after S. P. Lipshitz, R. A. Wannamaker and J. Vanderkooy,
+  "Quantization and Dither: A Theoretical Survey", <em>J. Audio Eng. Soc.</em> 40(5), 1992.</li>
+</ul>
+</body>
+</html>
