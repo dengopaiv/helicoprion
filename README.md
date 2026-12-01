@@ -3,19 +3,16 @@
 An accessible drum machine from Paleozoic Soundsystem: 20 drums, four blocks of 1–32 steps,
 sample kits, and every function on the keyboard, made to be used with the NVDA screen reader.
 
-This repository holds the **releases** of Helicoprion: the program to download, its manual,
-keys and licence. Development happens elsewhere.
-
 ## Download
 
-**[Releases](https://github.com/dengopaiv/helicoprion/releases)**: the newest is
-Helicoprion 5.0 beta; download the zip under its Assets.
+**[Releases](https://github.com/dengopaiv/helicoprion/releases)**: the newest version is
+always there; download the zip under its Assets.
 
 - Windows 10 or 11, 64-bit
 - Portable: unzip the folder anywhere and run `Helicoprion.exe`. Nothing is installed, no
   administrator rights are needed, and nothing goes online.
-- NVDA speaks through its Controller Client, which is in the zip. The status bar shows every
-  message too.
+- NVDA speaks through its Controller Client, which comes with the program. The status bar
+  shows every message too.
 
 ## Getting started
 
@@ -26,9 +23,9 @@ Helicoprion 5.0 beta; download the zip under its Assets.
 3. Press `2` to choose the Snare and play it, then `T` and `G` for steps 5 and 13.
 4. `L` opens the kits: move through a kit's drums to hear them, `Enter` loads it.
 
-`F1` lists every key. The full manual is [MANUAL.html](MANUAL.html) (also beside the program
-in the zip), and the keys are in [KEYBINDINGS.md](KEYBINDINGS.md). How Helicoprion grew from
-1.0 to now, and why: [CHANGELOG.md](CHANGELOG.md).
+`F1` lists every key. The full manual is [MANUAL.html](MANUAL.html), beside the program, and
+the keys are in [KEYBINDINGS.md](KEYBINDINGS.md). How Helicoprion grew from 1.0 to now, and
+why: [CHANGELOG.md](CHANGELOG.md).
 
 ## What it does
 
@@ -62,6 +59,6 @@ You can make your own: the manual says how.
 
 Helicoprion is under the [PolyForm Noncommercial License 1.0.0](LICENSE.md): free for any
 noncommercial use. The sounds have their own licences and credits, in each kit's
-`CREDITS.txt` in the zip; **Rock Room is CC BY-NC 4.0**. The libraries Helicoprion uses are
-listed with their licences in `THIRD-PARTY-NOTICES.txt` in the zip, and the manual's Credits
+`CREDITS.txt` (in the `Kits` folder beside the program); **Rock Room is CC BY-NC 4.0**. The
+libraries Helicoprion uses are listed with their licences in `THIRD-PARTY-NOTICES.txt`, and the manual's Credits
 name the people, libraries and published methods behind it.
