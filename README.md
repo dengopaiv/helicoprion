@@ -8,8 +8,8 @@ keys and licence. Development happens elsewhere.
 
 ## Download
 
-**[Latest release](https://github.com/dengopaiv/helicoprion/releases/latest)**: download
-`Helicoprion version 5.0 beta.zip` under Assets.
+**[Releases](https://github.com/dengopaiv/helicoprion/releases)**: the newest is
+Helicoprion 5.0 beta; download the zip under its Assets.
 
 - Windows 10 or 11, 64-bit
 - Portable: unzip the folder anywhere and run `Helicoprion.exe`. Nothing is installed, no
