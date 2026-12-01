@@ -4,29 +4,34 @@ Helicoprion is an accessible drum machine for Windows, made to be used with the 
 reader, by Paleozoic Soundsystem. This is its history: every version, what it brought, and
 why the project changed course when it did. The newest version is first.
 
+**1.0 is the first full release.** Before it, Helicoprion went through development versions
+numbered from 1.0 to 5.0 beta. They keep those numbers here, marked **dev**, so "dev 1.0"
+(2025) and the released 1.0 (2026) are not confused; the released 1.0 was developed as 5.0
+beta. Pattern files have numbers of their own (format 3.0 to 5.1), which are unchanged.
+
 ## The story so far
 
 | When | Version | What happened |
 | --- | --- | --- |
-| Nov 2025 | 1.0 | A keyboard-driven drum machine: 10 synthesized drums, 4 blocks of 16 steps, built on JUCE and the MDA DrumSynth engine |
-| Nov 2025 | 2.0–2.2 | The groove: swing, 1–32 steps per block, step divisions, polymetric blocks, ratchets |
-| Nov 2025 | 3.1 | Stereo: pan per step and per drum, random pan |
-| Dec 2025 | 4.0 beta | A new sound engine, Tiktaalik (the family's own drum synthesizer), and 20 drums |
+| Nov 2025 | dev 1.0 | A keyboard-driven drum machine: 10 synthesized drums, 4 blocks of 16 steps, built on JUCE and the MDA DrumSynth engine |
+| Nov 2025 | dev 2.0–2.2 | The groove: swing, 1–32 steps per block, step divisions, polymetric blocks, ratchets |
+| Nov 2025 | dev 3.1 | Stereo: pan per step and per drum, random pan |
+| Dec 2025 | dev 4.0 beta | A new sound engine, Tiktaalik (the family's own drum synthesizer), and 20 drums |
 | Dec 2025–Jun 2026 | — | Helicoprion becomes part of Paleozoic Soundsystem |
-| Nov 2026 | (4.x, not released) | A full review of the JUCE version: direct NVDA speech, a kit browser, safe audio, drift-free timing, a true WAV export |
-| Nov 2026 | 4.5 beta (not released) | The sample edition: the synthesizer steps aside, eight sample kits and a limiter take over |
-| Dec 2026 | **5.0 beta** | Rewritten on wxWidgets with native Windows controls; the sound proven unchanged |
+| Nov 2026 | (dev 4.x, not released) | A full review of the JUCE version: direct NVDA speech, a kit browser, safe audio, drift-free timing, a true WAV export |
+| Nov 2026 | dev 4.5 beta (not released) | The sample edition: the synthesizer steps aside, eight sample kits and a limiter take over |
+| Dec 2026 | **1.0** | **The first full release.** Rewritten on wxWidgets with native Windows controls; the sound proven unchanged |
 
 **From synthesizer to samples.** Helicoprion began as a front end for synthesized drums: MDA
-DrumSynth in 1.0, then Tiktaalik in 4.0. Tiktaalik grew into a large instrument of its own
-and needed rebuilding without JUCE, so in 4.5 Helicoprion stopped depending on it and plays
+DrumSynth in dev 1.0, then Tiktaalik in dev 4.0. Tiktaalik grew into a large instrument of its own
+and needed rebuilding without JUCE, so in dev 4.5 Helicoprion stopped depending on it and plays
 sample kits instead, five of them rendered from Tiktaalik's own kits. Tiktaalik's sounds live
 on in those kits; patterns made with the synthesizer still open and keep their synth settings.
 
-**From custom controls to native ones.** Up to 4.5 the window was drawn by JUCE, and every
+**From custom controls to native ones.** Up to dev 4.5 the window was drawn by JUCE, and every
 control had to be taught to speak to the screen reader; the November 2026 review spent much of
 its effort on panels that lost focus, values spoken twice and buttons that didn't say whether
-they were on. 5.0 moved to wxWidgets, where menus, dialogs, lists and trees are Windows' own and
+they were on. 1.0 moved to wxWidgets, where menus, dialogs, lists and trees are Windows' own and
 NVDA reads them by itself. Only the pattern grid is a custom control.
 
 **Keeping the sound while changing everything else.** Before the JUCE version was retired, a
@@ -42,10 +47,11 @@ silently, including asking Windows what every control's name is.
 
 ---
 
-## 5.0 beta — 2026-12-01: the wxWidgets version
+## 1.0 — 2026-12-01: the first full release
 
-The first version on wxWidgets, with native Windows controls. The sequencer, the sound and the
-files are those of 4.5 beta; the window is new.
+The first released version, and the first on wxWidgets, with native Windows controls
+(developed as 5.0 beta). The sequencer, the sound and the files are those of dev 4.5 beta; the
+window is new.
 
 ### The window
 - **Menus with keys** (File, Pattern, Drum, Help); the settings panels became **real dialogs**
@@ -104,10 +110,10 @@ files are those of 4.5 beta; the window is new.
   message.
 - A portable zip: no installer, the Microsoft runtime included, nothing downloaded at any time.
 
-## 4.5 beta — 2026-11-29: the JUCE sample edition (not released)
+## dev 4.5 beta — 2026-11-29: the JUCE sample edition (not released)
 
 Helicoprion without the Tiktaalik synthesizer, playing sample kits. The last JUCE version; it
-was archived and never released, and 5.0 beta took its place.
+was archived and never released, and 1.0 took its place.
 
 - **Sample kits:** a folder per kit with a `kit.json` (which sound plays on which drum) and a
   `CREDITS.txt`. Eight kits: Tiktaalik TR Machines, Vintage Boxes, Acoustic Latin, Dark Electro
@@ -125,7 +131,7 @@ was archived and never released, and 5.0 beta took its place.
 ## The 2026 review of the JUCE version (not released)
 
 In November 2026 the JUCE version was reviewed from end to end before going further. This work
-is part of 4.5 beta.
+is part of dev 4.5 beta.
 
 ### Added
 - **Direct NVDA speech** through the NVDA Controller Client; the program checks for it at
@@ -163,12 +169,12 @@ is part of 4.5 beta.
 
 ## 2025-12 to 2026-06: Paleozoic Soundsystem
 
-With 4.0 beta Helicoprion took the company name Paleozoic Soundsystem, and in June 2026 it was
+With dev 4.0 beta Helicoprion took the company name Paleozoic Soundsystem, and in June 2026 it was
 rebranded and its read-me rewritten. It became part of the Paleozoic Soundsystem family of accessible music programs, named
 after animals of the Paleozoic era. *Helicoprion* is an early Permian eugeneodont, a relative of
 today's ratfish, with a spiral tooth whorl in its lower jaw.
 
-## 4.0 beta — 2025-12-09: Tiktaalik and 20 drums
+## dev 4.0 beta — 2025-12-09: Tiktaalik and 20 drums
 
 - **The Tiktaalik synthesis engine** replaced MDA DrumSynth: 20 synthesis modules per voice
   (tone, noise, filter, distortion, Karplus-Strong, wavetable, modal resonator, formant,
@@ -180,29 +186,29 @@ today's ratfish, with a spiral tooth whorl in its lower jaw.
 - Per-drum presets, saved inside patterns (pattern format 4.0).
 - A Clear Settings panel (`Shift+Delete`).
 
-## 3.1 — 2025-11-29: stereo
+## dev 3.1 — 2025-11-29: stereo
 
-There is no 3.0; 3.1 followed 2.2 on the same day.
+There is no dev 3.0; dev 3.1 followed dev 2.2 on the same day.
 
 - **Pan** per step, per drum and for the whole pattern, with random pan per hit and Randomise
   Pan for a block or all blocks.
 - Sliders take an exact value: press `Enter` and type it.
 - `Ctrl` + step key turns a step's ratchet on or off.
 
-## 2.2 — 2025-11-29: ratchets
+## dev 2.2 — 2025-11-29: ratchets
 
 - **Ratchets:** a step plays 2, 3, 4, 6 or 8 times, with a shape (none, decay, crescendo,
   triangle, random).
 - Ratchet defaults for the pattern and for each block.
 
-## 2.1 — 2025-11-26: samples on every drum
+## dev 2.1 — 2025-11-26: samples on every drum
 
 - Samples on all 10 drums (from 6); stereo samples become mono at the right loudness, and mono
   samples play on both speakers.
 - One Play/Stop button; one remembered folder for every file dialog; saving asks before
   replacing a file.
 
-## 2.0 — 2025-11-26: the groove engine
+## dev 2.0 — 2025-11-26: the groove engine
 
 - **Swing:** each step can be pushed toward the next.
 - **1–32 steps per block** (from a fixed 16) and **step divisions** from 1/4 to 1/32, with
@@ -211,7 +217,7 @@ There is no 3.0; 3.1 followed 2.2 on the same day.
 - **Polymetric mode:** each drum loops its own number of steps.
 - A new default kit; pattern format 3.0.
 
-## 1.0 — 2025-11-25: the first drum machine
+## dev 1.0 — 2025-11-25: the first drum machine
 
 - 10 drums synthesized by the MDA DrumSynth engine, with 15 TR-808 presets.
 - 64 steps in 4 blocks of 16; volume and timing per step.

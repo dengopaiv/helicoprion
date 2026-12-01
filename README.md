@@ -35,8 +35,8 @@ why: [CHANGELOG.md](CHANGELOG.md).
 - **Sequencer:** four blocks of 1–32 steps. Each pad has a level and a pan; each step has a
   velocity, a pan shift, swing and **ratchets** (2–8 hits with a shape). Divisions 1/4–1/32
   with triplets, per block; **polymetric** blocks.
-- **Patterns** (`.shark`) keep everything, including each pad's sample. Patterns of the older
-  Helicoprion versions open.
+- **Patterns** (`.shark`) keep everything, including each pad's sample. Patterns of Helicoprion's
+  development versions open.
 - **Save as sound:** exactly one pass of the pattern, so copies loop; WAV at 44.1 kHz, 16-bit
   with dither, 24-bit or 32-bit float. One pad alone, or every pad to its own file, lined up
   with each other.
