@@ -27,7 +27,8 @@ Helicoprion 5.0 beta; download the zip under its Assets.
 4. `L` opens the kits: move through a kit's drums to hear them, `Enter` loads it.
 
 `F1` lists every key. The full manual is [MANUAL.html](MANUAL.html) (also beside the program
-in the zip), and the keys are in [KEYBINDINGS.md](KEYBINDINGS.md).
+in the zip), and the keys are in [KEYBINDINGS.md](KEYBINDINGS.md). How Helicoprion grew from
+1.0 to now, and why: [CHANGELOG.md](CHANGELOG.md).
 
 ## What it does
 
